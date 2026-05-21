@@ -1,0 +1,30 @@
+/* 1. Element Selector */
+p {
+    color: blue;
+    font-size: 18px;
+}
+
+/* 2. Class Selector */
+.highlight {
+    background-color: yellow;
+    color: black;
+    padding: 5px;
+}
+
+/* 3. ID Selector */
+#main-heading {
+    color: red;
+    text-align: center;
+}
+
+/* 4. Group Selector */
+h2, h3 {
+    color: green;
+    font-family: Arial;
+}
+
+/* 5. Descendant Selector */
+div p {
+    color: purple;
+    font-weight: bold;
+}
